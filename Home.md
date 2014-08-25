@@ -1,0 +1,12 @@
+Welcome to the Coordination wiki!
+
+## Style guides
+* [MediaWiki Generic Coding conventions](http://www.mediawiki.org/wiki/Manual:Coding_conventions)
+* [MediaWiki JavaScript coding conventions](http://www.mediawiki.org/wiki/Manual:Coding_conventions/JavaScript)
+* [MediaWiki UI style guide guides](https://tools.wmflabs.org/styleguide/)
+* [Outdated (but still useful) UI style guide](http://www.mediawiki.org/wiki/Wikimedia_Foundation_Design)
+
+##Useful resources
+* [MediaWiki API](http://www.mediawiki.org/wiki/API:Main_page)
+* [Good presentation about GIT basics](http://gitolite.com/gcs.html#%2813%29)
+
