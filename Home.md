@@ -1,5 +1,9 @@
 Welcome to the Coordination wiki!
 
+Communication in mailing lists can be in Armenian or English.
+Comments in code should be in English, as we expect folks from all the world to work with code later.
+We should follow following guides and conventions.
+
 ## Style guides
 * [MediaWiki Generic Coding conventions](http://www.mediawiki.org/wiki/Manual:Coding_conventions)
 * [MediaWiki JavaScript coding conventions](http://www.mediawiki.org/wiki/Manual:Coding_conventions/JavaScript)
