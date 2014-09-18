@@ -13,6 +13,7 @@ We should follow following guides and conventions.
 ##Useful resources
 * [MediaWiki API](http://www.mediawiki.org/wiki/API:Main_page)
 * [Good presentation about GIT basics](http://gitolite.com/gcs.html#%2813%29)
+* [Library we're going to use for i18n](https://github.com/wikimedia/jquery.i18n)
 
 ##IEG Grant related pages
 * [Main proposal page on Meta] (https://meta.wikimedia.org/wiki/Grants:IEG/Tools_for_Armenian_Wikisource_and_beyond)
