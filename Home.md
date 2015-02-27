@@ -1,7 +1,11 @@
 Welcome to the Coordination wiki!
 
 Communication in mailing lists can be in Armenian or English.
+
 Comments in code should be in English, as we expect folks from all the world to work with code later.
+
+**Please, comment extensively!** It should be easy to maintain and modify our code for others.
+
 We should follow following guides and conventions.
 
 ## Style guides
